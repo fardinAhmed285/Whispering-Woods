@@ -753,6 +753,7 @@ MonoBehaviour:
   fireEffect: {fileID: 447938466}
   fireLight: {fileID: 230080400}
   healPerSecond: 5
+  ghostBlockRadius: 10
   manager: {fileID: 32057121}
 --- !u!1001 &39367309
 PrefabInstance:
@@ -3684,6 +3685,7 @@ MonoBehaviour:
   fireEffect: {fileID: 452859123}
   fireLight: {fileID: 398243404}
   healPerSecond: 5
+  ghostBlockRadius: 10
   manager: {fileID: 32057121}
 --- !u!1001 &156781310
 PrefabInstance:
@@ -27167,6 +27169,7 @@ MonoBehaviour:
   fireEffect: {fileID: 769965860}
   fireLight: {fileID: 67735930}
   healPerSecond: 5
+  ghostBlockRadius: 10
   manager: {fileID: 32057121}
 --- !u!135 &753575202
 SphereCollider:
@@ -38590,6 +38593,7 @@ MonoBehaviour:
   fireEffect: {fileID: 1335318124}
   fireLight: {fileID: 623151034}
   healPerSecond: 5
+  ghostBlockRadius: 10
   manager: {fileID: 32057121}
 --- !u!1001 &994280688
 PrefabInstance:
@@ -51902,6 +51906,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1797351688}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1797351695}
   m_SourcePrefab: {fileID: 100100000, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
 --- !u!1001 &1283839194
 PrefabInstance:
@@ -59335,6 +59342,7 @@ MonoBehaviour:
   fireEffect: {fileID: 1542222066}
   fireLight: {fileID: 784168834}
   healPerSecond: 5
+  ghostBlockRadius: 10
   manager: {fileID: 32057121}
 --- !u!1 &1391259526
 GameObject:
@@ -75000,6 +75008,25 @@ MonoBehaviour:
   maxRange: 40
   aimRadius: 2.5
   aimRadiusPerMetre: 0.05
+--- !u!114 &1797351695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1797351665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c65c2ce2fb5b4508bea1a78d0c53b2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSpells
+  tripleShotDamage: 10
+  spreadAngle: 15
+  tripleShotCooldown: 3
+  blastRadius: 6
+  blastDamage: 25
+  blastCooldown: 8
+  blastEffect: {fileID: 0}
 --- !u!1001 &1797449584
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -78388,6 +78415,7 @@ MonoBehaviour:
   fireEffect: {fileID: 1002805979}
   fireLight: {fileID: 219926034}
   healPerSecond: 5
+  ghostBlockRadius: 10
   manager: {fileID: 32057121}
 --- !u!1 &1947647054
 GameObject:
