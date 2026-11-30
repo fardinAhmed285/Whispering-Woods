@@ -22,6 +22,17 @@ public class GhostProjectile : MonoBehaviour
         Destroy(gameObject, lifetime);
     }
 
+    // Enemy shot that flies straight (no homing), so it can be dodged
+    public void LaunchStraight(Vector3 point)
+    {
+        target = null;
+        targetPoint = point;
+        firedByPlayer = false;
+        launched = true;
+
+        Destroy(gameObject, lifetime);
+    }
+
     public void LaunchAtEnemyPoint(Vector3 point)
     {
         target = null;

@@ -94,10 +94,13 @@ public class CampfireInteraction : MonoBehaviour
     private bool playerNearby = false;
     private PlayerHealth playerHealth;
     private float blockedMessageTimer;
+    private CampfireWaves waves;
     private int blockingGhosts;
 
     private void Start()
     {
+        waves = GetComponentInParent<CampfireWaves>();
+
         if (fireEffect != null)
             fireEffect.SetActive(false);
 
@@ -128,11 +131,23 @@ public class CampfireInteraction : MonoBehaviour
                 blockedMessageTimer = 2f;
                 Debug.Log("Can't light the fire: " + blockingGhosts + " ghost(s) nearby.");
             }
+            else if (waves != null && !waves.Completed)
+            {
+                // This fire has a wave defense: lighting starts it instead
+                waves.StartDefense();
+            }
             else
             {
                 LightCampfire();
             }
         }
+    }
+
+    // Used by CampfireWaves once every wave is cleared
+    public void LightAfterDefense()
+    {
+        if (!isLit)
+            LightCampfire();
     }
 
     private int CountGhostsNearby()
