@@ -32,6 +32,8 @@ public class WolfWander : MonoBehaviour
     [Header("Trust")]
     public int trustLevel = 0;
     public int trustRequiredToFollow = 3;
+    [Tooltip("Already tamed and following the player when the game starts.")]
+    public bool startsTamed = false;
 
     [Header("World Food")]
     public float foodSearchRadius = 12f;
@@ -133,6 +135,12 @@ public class WolfWander : MonoBehaviour
         animator.SetBool(runningParameter, false);
 
         EnterState(WolfState.Wander);
+
+        if (startsTamed)
+        {
+            trustLevel = Mathf.Max(trustLevel, trustRequiredToFollow);
+            ToggleCompanion();
+        }
     }
 
     void Update()
