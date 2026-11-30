@@ -74182,6 +74182,7 @@ MonoBehaviour:
   campfireManager: {fileID: 32057121}
   wolf: {fileID: 139260934}
   wolfHealth: {fileID: 139260940}
+  guardianWanderAI: {fileID: 1842540618}
   detectionRadius: 15
   eventCheckInterval: 2
   automaticMessageCooldown: 15
@@ -85186,6 +85187,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -0.726
       objectReference: {fileID: 0}
+    - target: {fileID: 649063858133588367, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 14.558399
+      objectReference: {fileID: 0}
     - target: {fileID: 1254288513271267624, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
       propertyPath: offset.x
       value: 6
@@ -85202,6 +85207,14 @@ PrefabInstance:
       propertyPath: offset.z
       value: 1.5
       objectReference: {fileID: 0}
+    - target: {fileID: 2084864663061176675, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: visibleTime
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3735289966841053888, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: visibleTime
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 4579666319760890982, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
       propertyPath: m_Name
       value: Parkour
@@ -85213,6 +85226,18 @@ PrefabInstance:
     - target: {fileID: 6521792823344164714, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
       propertyPath: offset.z
       value: -1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6662463041074836600, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: shakeTime
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7104072571536122503, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: visibleTime
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8935672281604306660, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: shakeTime
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
