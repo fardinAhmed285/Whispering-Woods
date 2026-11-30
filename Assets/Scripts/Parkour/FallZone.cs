@@ -1,37 +1,40 @@
 using UnityEngine;
 
-// Big trigger under the parkour: falling sends you back to the last
-// parkour checkpoint (or Fallback Point) instead of killing you.
+// Put on the parkour root. During a run, touching the terrain (= you fell)
+// sends you back to the start. Works on hilly ground.
 public class FallZone : MonoBehaviour
 {
-    public Transform fallbackPoint;
-    public float damage = 10f;
+    private PlayerHealth player;
 
-    void OnTriggerEnter(Collider other)
+    void Update()
     {
-        PlayerHealth health = other.GetComponentInParent<PlayerHealth>();
-
-        if (health == null || health.IsDead)
+        if (player == null)
+        {
+            player = FindFirstObjectByType<PlayerHealth>();
             return;
+        }
 
-        Vector3 respawn = ParkourCheckpoint.LastPosition ??
-            (fallbackPoint != null ? fallbackPoint.position : health.transform.position);
+        // Dying ends the run (you respawn at a campfire instead)
+        if (player.IsDead)
+        {
+            ParkourCheckpoint.Clear();
+            return;
+        }
 
-        CharacterController controller = health.GetComponent<CharacterController>();
-        PlayerKnockback knockback = health.GetComponent<PlayerKnockback>();
+        if (ParkourCheckpoint.IsActive && IsOnTerrain())
+            ParkourCheckpoint.SendPlayerBack(player);
+    }
 
-        if (knockback != null)
-            knockback.Stop();
+    bool IsOnTerrain()
+    {
+        Vector3 origin = player.transform.position + Vector3.up * 0.3f;
 
-        if (controller != null)
-            controller.enabled = false;
+        if (Physics.Raycast(origin, Vector3.down, out RaycastHit hit, 0.6f,
+                ~0, QueryTriggerInteraction.Ignore))
+        {
+            return hit.collider is TerrainCollider;
+        }
 
-        health.transform.position = respawn + Vector3.up * 0.5f;
-
-        if (controller != null)
-            controller.enabled = true;
-
-        health.TakeDamage(damage);
-        Debug.Log("Fell! Back to the last checkpoint.");
+        return false;
     }
 }
