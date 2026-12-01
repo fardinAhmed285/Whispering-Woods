@@ -75646,6 +75646,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c65c2ce2fb5b4508bea1a78d0c53b2c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSpells
+  tripleShotDamage: 10
+  shotSpacing: 0.6
+  tripleShotCooldown: 3
+  blastRadius: 6
+  blastDamage: 25
+  blastPush: 4
+  blastCooldown: 8
+  blastColor:
+    r: 0.4
+    g: 1
+    b: 0.8
+    a: 1
+  blastEffect: {fileID: 0}
 --- !u!114 &1797351702
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85211,13 +85224,29 @@ PrefabInstance:
       propertyPath: visibleTime
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 3327821149650097657, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3735289966841053888, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
       propertyPath: visibleTime
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 3766645484594168428, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4579666319760890982, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
       propertyPath: m_Name
       value: Parkour
+      objectReference: {fileID: 0}
+    - target: {fileID: 5204571105698973871, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931595236778090298, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6521792823344164714, guid: e562109aa51b44da79c966ca0e7cc7c7, type: 3}
       propertyPath: offset.x

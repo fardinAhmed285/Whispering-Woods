@@ -3,7 +3,7 @@ using UnityEngine;
 public class DetectorCube : MonoBehaviour
 {
     // Arrastra al hada desde la Jerarquía a esta variable en el Inspector
-    public HadaIA referenciaHada; 
+    public FairyBehavior referenciaHada;
     
     // Cuántos segundos durará el efecto de evitar enemigos
     public float duracionEvasion = 10f;
