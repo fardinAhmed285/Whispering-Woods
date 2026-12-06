@@ -42,12 +42,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 509555960779546016}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06c5007678075714f94e25b9c2f6bd4e, type: 3}
+  m_Script: {fileID: 11500000, guid: b8a7acc5fb620bc43ab5b6370e69c789, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WingFlap
   flapSpeed: 25
-  maxAngle: 30
-  invertDirection: 1
+  maxAngle: 20
+  invertDirection: 0
 --- !u!1 &4142487257335277676
 GameObject:
   m_ObjectHideFlags: 0
@@ -115,7 +115,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c067d29dcf2c12e4ab0cd6d961f86131, type: 2}
+  - {fileID: 2100000, guid: eae436ff4683f594bb6b91020011a22b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -202,11 +202,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5988130823397431886}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06c5007678075714f94e25b9c2f6bd4e, type: 3}
+  m_Script: {fileID: 11500000, guid: b8a7acc5fb620bc43ab5b6370e69c789, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WingFlap
   flapSpeed: 25
-  maxAngle: 30
+  maxAngle: 20
   invertDirection: 0
 --- !u!1 &6081369657077179522
 GameObject:
@@ -309,7 +309,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 2508af66fc3a7fd49a4c6a71244a5b27, type: 2}
+  - {fileID: 2100000, guid: c3cac2f8aef3bd84fbf173a209d8f773, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -422,7 +422,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 2508af66fc3a7fd49a4c6a71244a5b27, type: 2}
+  - {fileID: 2100000, guid: c3cac2f8aef3bd84fbf173a209d8f773, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
