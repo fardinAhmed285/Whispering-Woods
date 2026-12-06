@@ -163,7 +163,7 @@ Whispering Woods was developed collaboratively, with responsibilities distribute
 |---|---|---|
 | Axel | Project Manager | Project coordination and management |
 | Fardin Ahmed | AI & Technical Development | AI systems, Gemini integration, procedural environment systems, and gameplay mechanics |
-| Victor | AI & Technical Development | AI-related gameplay systems and technical implementation |
+| Victor | Pending... | Pending... |
 | Abu | AI & Game Design | Game design, visual direction, and environment design |
 
 ### My Contributions — Fardin Ahmed
