@@ -1,11 +1,21 @@
 # 🌲 Whispering Woods
 ### An AI-Driven Magical Forest Survival & Exploration Game
 
+<p align="center">
+  <a href="https://youtu.be/Qxx_Ts1XLUI">
+    <img src="https://img.youtube.com/vi/Qxx_Ts1XLUI/maxresdefault.jpg" alt="Whispering Woods Gameplay Demo" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <strong>▶ <a href="https://youtu.be/Qxx_Ts1XLUI">Watch Gameplay Demo</a></strong>
+</p>
+
+---
+
 **Whispering Woods** is an atmospheric 3D adventure game built with Unity, combining procedural environment generation, intelligent AI characters, interactive storytelling, and survival mechanics.
 
 Explore a mysterious enchanted forest, encounter supernatural creatures, interact with an intelligent forest guardian, and survive alongside a loyal wolf companion. The world combines traditional game AI with generative AI to create more dynamic and immersive interactions.
-
----
 
 ## 🎮 Game Overview
 
