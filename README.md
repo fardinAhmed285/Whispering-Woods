@@ -1,152 +1,123 @@
 # 🌲 Whispering Woods
+### An AI-Driven Magical Forest Survival & Exploration Game
 
-**Whispering Woods** is an AI-powered survival adventure game developed in Unity. Explore a mysterious forest, interact with intelligent characters, survive supernatural threats, and rely on an AI-controlled wolf companion as you uncover the secrets hidden within the woods.
+<p align="center">
+  <a href="https://youtu.be/Qxx_Ts1XLUI">
+    <img src="https://img.youtube.com/vi/Qxx_Ts1XLUI/maxresdefault.jpg" alt="Whispering Woods Gameplay Demo" width="100%">
+  </a>
+</p>
 
-The project combines traditional game development with AI-driven interactions, autonomous NPC behaviour, and companion AI to create a more dynamic gameplay experience.
-
-\<p align="center">   \<a href="[https://youtu.be/Qxx_Ts1XLUI](https://youtu.be/Qxx_Ts1XLUI)">     \<img src="[https://img.youtube.com/vi/Qxx_Ts1XLUI/maxresdefault.jpg](https://img.youtube.com/vi/Qxx_Ts1XLUI/maxresdefault.jpg)" alt="Whispering Woods Gameplay Demo" width="800">   \</a>   \<br>   \<b>▶ Watch the Gameplay Demo\</b> \</p>
+<p align="center">
+  <strong>▶ <a href="https://youtu.be/Qxx_Ts1XLUI](https://www.youtube.com/watch?v=bHlmCY2zc0w">Watch Gameplay Demo</a></strong>
+</p>
 
 ---
 
-## 🎮 Game Features
+**Whispering Woods** is an atmospheric 3D adventure game built with Unity, combining procedural environment generation, intelligent AI characters, interactive storytelling, and survival mechanics.
 
-### 🌲 Procedurally Generated Forest
+Explore a mysterious enchanted forest, encounter supernatural creatures, interact with an intelligent forest guardian, and survive alongside a loyal wolf companion. The world combines traditional game AI with generative AI to create more dynamic and immersive interactions.
 
-- Large forest environment generated using procedural terrain techniques.
-- Perlin Noise-based terrain generation.
-- Dense forest environment designed for exploration and survival.
-- Dynamic environmental elements and campfire locations.
+## 🎮 Game Overview
 
-### 🤖 AI-Powered Guardian – Eldrin
+The player finds themselves in a mysterious forest filled with magical creatures, hidden dangers, and ancient secrets.
 
-- An intelligent Guardian character powered by Google's Gemini API.
-- Context-aware conversations with the player.
-- Dynamic dialogue instead of relying entirely on predefined responses.
-- Autonomous wandering behaviour.
-- Guardian movement and behaviour adapt when the player initiates interaction.
+Unlike traditional games where every character follows a completely predefined dialogue system, Whispering Woods introduces AI-driven interactions that allow the player to communicate with the forest guardian through dynamically generated conversations.
 
-### 🐺 AI Wolf Companion
+The experience combines exploration, survival, companion mechanics, and intelligent NPC behaviour within a procedurally generated environment.
 
-- Companion wolf that assists the player throughout the game.
-- Call the wolf to your location.
-- Command the wolf to attack nearby threats.
-- Wolf health and hunger mechanics.
-- Berry collection to support the wolf's survival.
+## ✨ Key Features
 
-### 👻 Supernatural Enemies
+### 🌳 Procedurally Generated Environment
+- Procedural forest terrain generation using Perlin noise.
+- Large-scale terrain generation with a 1000 × 1000 terrain configuration.
+- Forest environment populated with natural elements and atmospheric scenery.
+- Universal Render Pipeline (URP) for modern real-time rendering.
 
-- Ghosts that introduce threats throughout the forest.
-- Survival-focused gameplay.
-- Player and companion cooperation when dealing with hostile entities.
+### 🧙 AI-Powered Forest Guardian
+- Interactive forest guardian named **Eldrin**.
+- Powered by Google's Gemini generative AI.
+- Dynamic conversational responses rather than relying exclusively on predefined dialogue.
+- Contextual interaction between the player and the guardian.
+- Guardian wandering behaviour with the ability to stop and respond when approached for dialogue.
+- Interactive dialogue UI with message bubbles and conversation panels.
 
-### 🔥 Campfire System
+### 🐺 Intelligent Wolf Companion
+- A companion wolf that accompanies the player throughout the forest.
+- Companion interaction and command mechanics.
+- Wolf attack behaviour against nearby threats.
+- Hunger and health-related gameplay mechanics.
+- Berry collection as part of the companion's survival system.
 
+### 👻 Supernatural Encounters
+- Ghost entities that introduce danger and unpredictability.
+- Interactive combat and enemy encounters.
+- AI-driven character behaviour and environmental interactions.
+
+### 🔥 Survival Mechanics
 - Six campfire locations distributed throughout the environment.
-- Campfires serve as important environmental gameplay elements.
-- Integrated campfire management.
+- Campfire-based gameplay interactions.
+- Wolf hunger and health systems.
+- Collectible resources and companion management.
+
+### 🎥 Camera & Player Interaction
+- Cinemachine-powered camera system.
+- Unity Input System integration.
+- Interactive gameplay controls and UI.
+- Real-time character and environment interaction.
 
 ---
 
-## 🧠 Artificial Intelligence Implementation
+## 🧠 Technical Architecture
 
-One of the main objectives of Whispering Woods is to integrate AI into gameplay beyond traditional scripted interactions.
+The project combines traditional game development techniques with generative AI.
 
-| AI Component          | Implementation                              |
-| --------------------- | ------------------------------------------- |
-| Guardian Intelligence | Google Gemini API                           |
-| Dynamic Conversations | Context-aware LLM interactions              |
-| Guardian Behaviour    | Autonomous wandering and interaction states |
-| Wolf Companion        | AI-controlled companion behaviour           |
-| Enemy Interaction     | Companion attack mechanics                  |
+| System | Technology / Approach |
+|---|---|
+| Game Engine | Unity 6 |
+| Rendering | Universal Render Pipeline (URP) |
+| Environment Generation | Procedural Generation, Perlin Noise |
+| Guardian Intelligence | Google Gemini API |
+| Guardian Behaviour | Custom Unity AI Behaviour |
+| Companion AI | Custom Wolf AI Systems |
+| Camera | Cinemachine |
+| Input | Unity Input System |
+| UI | Unity UI |
+| Programming Language | C# |
 
-### AI Guardian Architecture
+### AI Integration
 
-The Guardian, Eldrin, uses Google's Gemini model to generate conversational responses.
+One of the main technical aspects of Whispering Woods is integrating a generative AI model into a real-time Unity game.
 
-The interaction system connects the player's dialogue interface with the Guardian's AI backend.
+The forest guardian, Eldrin, uses Google's Gemini model to generate conversational responses when the player interacts with him.
 
-Key capabilities:
+The integration connects the game's interaction system with an external generative AI service, allowing dialogue to be generated dynamically rather than selecting exclusively from a fixed collection of dialogue lines.
 
-- Generates dynamic responses based on player interactions.
-- Supports contextual conversations.
-- Integrates with Unity's UI dialogue system.
-- Coordinates dialogue interactions with the Guardian's movement behaviour.
+The guardian also has an independent wandering behaviour. When the player initiates an interaction, the wandering behaviour is interrupted so that the guardian can engage in conversation.
 
-**AI Model:** Gemini 3.8 Flash
-
----
-
-## 🛠️ Technology Stack
-
-| Technology                      | Purpose                               |
-| ------------------------------- | ------------------------------------- |
-| Unity                           | Game engine                           |
-| C#                              | Gameplay programming and game systems |
-| Universal Render Pipeline (URP) | Graphics rendering                    |
-| Google Gemini API               | AI-powered conversations              |
-| Cinemachine 3                   | Camera management                     |
-| Unity Input System              | Player input handling                 |
-| Perlin Noise                    | Procedural terrain generation         |
-
-### Unity Packages
-
-- Universal Render Pipeline
-- Cinemachine 3.1.7
-- Input System 1.16.0
+This creates a combination of conventional game AI and generative AI within the same character system.
 
 ---
 
-## 🎮 Controls
+## 🕹️ Controls
 
-| Key / Input        | Action                     |
-| ------------------ | -------------------------- |
-| H                  | Call the wolf companion    |
-| Q                  | Command the wolf to attack |
-| Right Mouse Button | Command the wolf to attack |
-
----
-
-## 📂 Project Structure
-
-```text
-Whispering-Woods/
-│
-├── Assets/
-│   ├── Scripts/
-│   │   ├── AI/
-│   │   ├── Guardian/
-│   │   ├── Wolf/
-│   │   └── Gameplay/
-│   │
-│   ├── Scenes/
-│   ├── Prefabs/
-│   ├── Materials/
-│   ├── Models/
-│   ├── Textures/
-│   ├── Audio/
-│   └── UI/
-│
-├── Packages/
-│
-├── ProjectSettings/
-│
-├── Recordings/
-│
-└── README.md
-```
-
-*Note: The structure above illustrates the main logical areas of the project; individual folder names may differ in the actual Unity project.*
+| Key / Input | Action |
+|---|---|
+| H | Call the wolf companion |
+| Q / Right Mouse Button | Command the wolf to attack |
+| Mouse | Interact with game UI and dialogue |
+ 
+*Additional movement and interaction controls depend on the configured player input system.*
 
 ---
 
-## 🚀 Getting Started
+## 🛠️ Getting Started
 
 ### Prerequisites
 
 - Unity Hub
-- Compatible Unity Editor version
+- Unity 6.3 (6000.3.25f1)
 - Git
-- Google Gemini API key
+- Google Gemini API access for AI-powered guardian conversations
 
 ### Installation
 
@@ -156,70 +127,134 @@ Whispering-Woods/
 git clone https://github.com/fardinAhmed285/Whispering-Woods.git
 ```
 
-**2. Open the project**
+**2. Open Unity Hub**
 
-- Launch Unity Hub.
-- Select Add Project.
-- Navigate to the cloned repository.
-- Open the project using its compatible Unity Editor version.
+- Select `Add` or `Add project from disk`.
+- Navigate to the cloned `Whispering-Woods` directory.
+- Open the project using Unity 6.3.
 
-**3. Configure the Gemini API**
+**3. Allow Unity to import the project**
 
-Configure your Google Gemini API credentials according to the project's AI integration setup.
+Unity will automatically resolve the required packages and import the project assets.
 
-Do not commit API keys or other sensitive credentials to the repository.
+**4. Configure Gemini API access**
 
-**4. Run the game**
+The guardian's conversational functionality requires access to Google's Gemini API.
 
-Open the main game scene in Unity and press Play.
+Configure the API credentials according to the project's Gemini integration. Keep API keys private and never commit credentials to the repository.
+
+**5. Run the game**
+
+Open the appropriate game scene in Unity and press the Play button.
 
 ---
 
-## 👥 Development Team
+## 📦 Dependencies
 
-Whispering Woods was developed collaboratively, with team members responsible for different areas of the game.
+The project uses the following Unity packages:
 
-| Team Member  | Role                               |
-| ------------ | ---------------------------------- |
-| Axel         | Project Manager                    |
-| Fardin Ahmed | AI Developer / Technical Developer |
-| Victor       | AI Developer / Technical Developer |
-| Abu          | AI Designer                        |
+- Universal Render Pipeline (URP) 17.3.0
+- Cinemachine 3.1.7
+- Input System 1.20.0
+- AI Navigation 2.0.14
+- Unity UI
+- Unity Timeline
 
-### My Contributions – Fardin Ahmed
+External AI integration:
+- Google Gemini API
 
-My primary focus was the AI implementation and technical development of the game.
+---
+
+## 👥 Team & Contributions
+
+Whispering Woods was developed collaboratively, with responsibilities distributed across project management, AI engineering, and game design.
+
+| Team Member | Role | Responsibilities |
+|---|---|---|
+| Axel | Project Manager | Project coordination and management |
+| Fardin Ahmed | AI & Technical Development | AI systems, Gemini integration, procedural environment systems, and gameplay mechanics |
+| Victor | Pending... | Pending... |
+| Abu | AI & Game Design | Game design, visual direction, and environment design |
+
+### My Contributions — Fardin Ahmed
+
+My primary focus was the technical and AI development of Whispering Woods.
 
 Key contributions included:
 
-- Implementing the AI-powered Guardian using Google's Gemini API.
-- Developing the Guardian's dynamic dialogue and interaction system.
-- Integrating AI-generated responses with Unity's dialogue UI.
-- Implementing autonomous Guardian wandering and interaction behaviour.
-- Working on AI companion functionality and gameplay integration.
-- Integrating AI systems with the wider Unity gameplay architecture.
+- Implementing procedural terrain generation using Perlin noise.
+- Developing the Gemini-powered forest guardian interaction system.
+- Integrating generative AI into Unity for dynamic NPC conversations.
+- Implementing guardian wandering and interaction behaviour.
+- Developing wolf companion interaction and command mechanics.
+- Working on gameplay systems connecting AI behaviour, UI interactions, and player input.
+- Integrating different gameplay components into the overall Unity project.
 
 ---
 
-## 🎥 Gameplay Demo
+## 🚀 Future Improvements
 
-Experience Whispering Woods in action:
+Potential areas for further development include:
 
-[**Watch the Full Gameplay Demo on YouTube**](https://youtu.be/Qxx_Ts1XLUI)
-
----
-
-## 📌 Project Information
-
-- **Project:** Whispering Woods
-- **Category:** AI-powered Survival Adventure
-- **Game Engine:** Unity
-- **Primary Language:** C#
-- **AI Integration:** Google Gemini
-- **Development Type:** Collaborative Team Project
+- Persistent conversational memory for AI characters.
+- More advanced NPC decision-making and autonomous behaviour.
+- Expanded enemy AI and combat mechanics.
+- Additional companion commands and behaviours.
+- Dynamic quests and AI-generated missions.
+- More complex survival and resource-management systems.
+- Expanded procedural world generation.
+- Improved environmental storytelling and exploration mechanics.
 
 ---
 
-## 📜 License
+## 📂 Project Structure
 
-This repository is available for educational and portfolio purposes. Please contact the project contributors before redistributing or reusing project assets and materials.
+The repository follows the standard Unity project structure:
+
+```text
+Whispering-Woods/
+│
+├── Assets/
+│   ├── Scenes/
+│   ├── Scripts/
+│   ├── Materials/
+│   ├── Prefabs/
+│   ├── Models/
+│   ├── Textures/
+│   ├── Audio/
+│   └── ...
+│
+├── Packages/
+│   └── manifest.json
+│
+├── ProjectSettings/
+│
+├── Recordings/
+│
+├── .gitignore
+└── README.md
+```
+
+*Individual asset and script directories may evolve as development progresses.*
+
+---
+
+## 🎯 Project Objectives
+
+Whispering Woods explores how traditional game development techniques can be combined with modern generative AI to create more interactive gaming experiences.
+
+The project focuses on:
+
+- Combining procedural generation with immersive 3D environments.
+- Integrating Large Language Models into interactive game characters.
+- Developing autonomous and command-driven companion behaviour.
+- Connecting AI systems with real-time gameplay mechanics.
+- Exploring the possibilities of AI-driven storytelling in video games.
+
+---
+
+
+
+---
+
+*Built with Unity & C#.
