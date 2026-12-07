@@ -1,4 +1,4 @@
-# 🌲 Whispering Woo
+# 🌲 Whispering Woods
 ### An AI-Driven Magical Forest Survival & Exploration Game
 
 <p align="center">
