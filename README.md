@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <strong>▶ <a href="https://youtu.be/Qxx_Ts1XLUI](https://www.youtube.com/watch?v=bHlmCY2zc0w">Watch Gameplay Demo</a></strong>
+  <strong>▶ <a href="https://www.youtube.com/watch?v=4cUs9Fj1Zm8">Watch Gameplay Demo</a></strong>
 </p>
 
 ---
